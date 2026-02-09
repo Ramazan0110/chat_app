@@ -1,0 +1,8 @@
+node_modules/
+.env
+chat.db
+dist/
+build/
+coverage/
+*.log
+.DS_Store
